@@ -1,0 +1,14 @@
+name: Leilao
+version: '${version}'
+main: com.leilao.AuctionPlugin
+api-version: '26.3'
+depend: [Vault]
+description: Casa de leilão (/ah) com GUI
+commands:
+  ah:
+    description: Abre o leilão ou vende o item da mão
+    usage: /ah [sell|vender <preço>]
+    aliases: [leilao]
+permissions:
+  leilao.use:
+    default: true
